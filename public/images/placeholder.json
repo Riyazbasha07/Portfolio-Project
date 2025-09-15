@@ -1,0 +1,11 @@
+{
+  "note": "Please add the following images to this folder:",
+  "required_images": {
+    "profile": "profile.jpg or profile.png - Your professional photo to replace RB text",
+    "certificates": {
+      "tap_academy": "tap-academy-certificate.jpg - Full Stack Web Development certificate",
+      "udemy": "udemy-certificate.jpg - Web Development certificate",
+      "skill_dzire": "skill-dzire-certificate.jpg - Full Stack Java certificate"
+    }
+  }
+}
